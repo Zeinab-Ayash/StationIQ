@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Local secrets / config (keep .env.example, ignore the real .env)
+.env
+
+# Runtime database (recreated automatically on first run)
+tracking_data.db
+
+# Generated reports
+*.xlsx
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

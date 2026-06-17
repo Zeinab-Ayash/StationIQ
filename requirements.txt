@@ -1,0 +1,19 @@
+# StationIQ dependencies
+# Install with:  pip install -r requirements.txt
+
+# Computer vision / detection / tracking
+opencv-python
+ultralytics
+scipy
+numpy
+
+# Configuration
+python-dotenv
+
+# Web dashboard
+flask
+flask-cors
+
+# Data / reporting
+pandas
+openpyxl
